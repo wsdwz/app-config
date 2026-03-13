@@ -1,0 +1,20 @@
+{
+  "latest_version": "1.0.0",
+  "force_update": false,
+  "download_url": "https://example.com/download/app-v1.0.0.exe",
+  "update_log": "1. 修复已知问题\n2. 优化性能\n3. 新增功能",
+  "announcement": {
+    "enabled": true,
+    "title": "系统公告",
+    "content": "欢迎使用本软件，如有问题请加入官方群组！",
+    "show_once": false
+  },
+  "group": {
+    "enabled": true,
+    "title": "加入官方群",
+    "qq_group": "123456789",
+    "qq_group_url": "https://qm.qq.com/xxxxxx",
+    "wechat_group_image": "",
+    "discord_url": ""
+  }
+}
